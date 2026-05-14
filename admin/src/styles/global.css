@@ -1,0 +1,46 @@
+:root {
+  --primary: #E8A0B4;
+  --primary-dark: #D4899B;
+  --primary-light: #F5D5DF;
+  --secondary: #C9A86C;
+  --accent: #8B5A5A;
+  --background: #F5F5F5;
+  --surface: #FFFFFF;
+  --text-primary: #2D2D2D;
+  --text-secondary: #666666;
+  --text-light: #999999;
+  --border: #E8E8E8;
+  --shadow: rgba(0, 0, 0, 0.08);
+  --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--background);
+  color: var(--text-primary);
+  line-height: 1.6;
+}
+
+.ant-layout {
+  background: var(--background) !important;
+}
+
+.ant-menu-dark {
+  background: #001529 !important;
+}
+
+.ant-btn-primary {
+  background-color: var(--primary) !important;
+  border-color: var(--primary) !important;
+}
+
+.ant-btn-primary:hover {
+  background-color: var(--primary-dark) !important;
+  border-color: var(--primary-dark) !important;
+}
